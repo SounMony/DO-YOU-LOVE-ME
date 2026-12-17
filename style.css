@@ -1,0 +1,59 @@
+body {
+   
+    /* This creates the soft pink background color */
+    background-color: #fce1e4; 
+    
+    /* These lines keep your cat and buttons perfectly centered */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+
+
+.container {
+    text-align: center;
+}
+
+#img {
+    width: 250px;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(241, 239, 239, 0.1);
+}
+
+h1 {
+    color: #f4ecf0;
+    margin-top: 20px;
+}
+
+.btn-container {
+    margin-top: 30px;
+    position: relative;
+    height: 50px; /* Space for the button to live in */
+}
+
+.btny {
+    padding: 15px 30px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+#yes {
+    background-color: #ff4d6d;
+    color: white;
+}
+
+#no {
+    background-color: #ffffff;
+    color: #ff4d6d;
+    position: fixed; /* This allows the button to move anywhere */
+    transition: 0.1s;   /* Makes the movement look a little smoother */
+    z-index: 999;       /* Keeps it on top of other elements */
+}
